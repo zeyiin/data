@@ -1,0 +1,6 @@
+{
+  "name": "Data Analytics & BI Dashboard",
+  "description": "Responsive Data Analytics & BI Dashboard featuring metric cards, interactive Chart.js visualizations, timeframe filtering, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
